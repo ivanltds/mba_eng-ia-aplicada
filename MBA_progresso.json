@@ -1,0 +1,112 @@
+{
+  "student": "Ivan Souza",
+  "email": "ivanltds@gmail.com",
+  "profile": "Dev experiente: Next.js, TypeScript, Node.js, Supabase, APIs REST. Novo em IA/ML.",
+  "start_date": "2026-06-05",
+  "current_epic": 1,
+  "current_sprint": 1,
+  "status": "em_andamento",
+  "epics": {
+    "E1": {
+      "title": "Fundamentos de ML para Devs",
+      "tutor": "Marcos",
+      "skill": "tutor-marcos",
+      "sprints": 2,
+      "status": "nao_iniciado",
+      "deliverable": "Classificador de texto do zero com PyTorch",
+      "completed_sprints": [],
+      "banca_status": "pendente",
+      "notes": []
+    },
+    "E2": {
+      "title": "Arquitetura de LLMs",
+      "tutor": "Sofia",
+      "skill": "tutor-sofia",
+      "sprints": 3,
+      "status": "nao_iniciado",
+      "deliverable": "Mini-GPT implementado (estilo Karpathy nanogpt)",
+      "completed_sprints": [],
+      "banca_status": "pendente",
+      "notes": []
+    },
+    "E3": {
+      "title": "Prompt Engineering & APIs",
+      "tutor": "Rafael",
+      "skill": "tutor-rafael",
+      "sprints": 2,
+      "status": "nao_iniciado",
+      "deliverable": "API Next.js com CoT + function calling + streaming",
+      "completed_sprints": [],
+      "banca_status": "pendente",
+      "notes": []
+    },
+    "E4": {
+      "title": "RAG — Retrieval-Augmented Generation",
+      "tutor": "Amanda",
+      "skill": "tutor-amanda",
+      "sprints": 3,
+      "status": "nao_iniciado",
+      "deliverable": "Sistema RAG multi-tenant com Supabase pgvector + RAGAS evals",
+      "completed_sprints": [],
+      "banca_status": "pendente",
+      "notes": []
+    },
+    "E5": {
+      "title": "Fine-tuning & Adaptation",
+      "tutor": "Diego",
+      "skill": "tutor-diego",
+      "sprints": 2,
+      "status": "nao_iniciado",
+      "deliverable": "Modelo fine-tunado com LoRA + comparativo com RAG",
+      "completed_sprints": [],
+      "banca_status": "pendente",
+      "notes": []
+    },
+    "E6": {
+      "title": "Agentes & Orquestração",
+      "tutor": "Lucia",
+      "skill": "tutor-lucia",
+      "sprints": 3,
+      "status": "nao_iniciado",
+      "deliverable": "Agente autônomo com HITL, observabilidade e estado persistente",
+      "completed_sprints": [],
+      "banca_status": "pendente",
+      "notes": []
+    },
+    "E7": {
+      "title": "MLOps & Observabilidade",
+      "tutor": "Henrique",
+      "skill": "tutor-henrique",
+      "sprints": 2,
+      "status": "nao_iniciado",
+      "deliverable": "Pipeline com evals RAGAS + dashboard Langfuse",
+      "completed_sprints": [],
+      "banca_status": "pendente",
+      "notes": []
+    },
+    "E8": {
+      "title": "System Design para IA",
+      "tutor": "Clara",
+      "skill": "tutor-clara",
+      "sprints": 2,
+      "status": "nao_iniciado",
+      "deliverable": "Architecture Decision Record de produto de IA completo",
+      "completed_sprints": [],
+      "banca_status": "pendente",
+      "notes": []
+    }
+  },
+  "banca_final": {
+    "status": "pendente",
+    "projeto_principal": null,
+    "github_portfolio": null
+  },
+  "session_log": [
+    {
+      "date": "2026-06-05",
+      "action": "Curso iniciado. Ementa e agentes tutores criados.",
+      "epic": null,
+      "sprint": null
+    }
+  ]
+}
